@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rest-inn-static-site
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
